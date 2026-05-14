@@ -2,18 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>
-      Billa Sayangku &amp; Tomi - 8 Month Anniversary ❤️💗
-    </title>
+    <title>Billa Sayangku &amp; Tomi - 8 Month Anniversary ❤️💗</title>
     <meta property="og:title" content="8 Month Anniversary - Billa Sayangku &amp; Tomi 💗" />
     <meta property="og:description" content="Only For Billa Sayang ❤️" />
     <meta property="og:image" content="https://raw.githubusercontent.com/tmctomystudio26/github.musik.io/main/1765671633-picsay.jpg" />
-    <meta property="og:url" content="https://tmctomystudio26.github.io/3Month-BillaSayang-Tomi/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Billa Sayangku &amp; Tomi" />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
     <meta name="description" content="Only For Billa Sayangku" />
     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
     <link rel="icon" type="image/svg+xml" href="https://raw.githubusercontent.com/tmctomystudio26/github.musik.io/main/1765671633-picsay.jpg" />
@@ -24,44 +18,26 @@
     <style>
       @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap');
       @import url('https://fonts.googleapis.com/css2?family=Caveat&display=swap');
-      @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap');
       @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap');
       @import url('https://fonts.googleapis.com/css2?family=Inter&family=Itim&display=swap');
 
-      :root {
-        --poppins: 'Poppins', sans-serif;
-        --nunito: 'Nunito Sans', sans-serif;
-        --caveat: 'Caveat', cursive;
-        --quicksand: 'Quicksand', sans-serif;
-        --itim: 'Itim', cursive;
-        --inter: 'Inter', sans-serif;
-      }
-
-      html, body {
-        position: relative;
-        height: 100%;
-      }
-
+      html, body { position: relative; height: 100%; }
       body {
         background: #000;
         font-family: 'Itim', cursive;
         font-size: 14px;
         color: #fff;
-        text-shadow: 0px 2px 2px rgba(0, 0, 0, .5);
-        margin: 0;
-        padding: 0;
+        text-shadow: 0px 2px 2px rgba(0,0,0,.5);
+        margin: 0; padding: 0;
       }
 
-      #bodyblur{opacity:.4;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.3);transition:all 1s ease;}
-      #wallpaper{animation: jj 8s infinite alternate;width:100%;height:100%;transform: scale(1);transition:all 1.3s ease;}
-      #wallpaper2, #wallpaper3, #wallpaper4{display:none}
-      @keyframes jj{0%{transform: scale(1);}50%{transform: scale(1.2);}100%{transform: scale(1);}}
+      #bodyblur { opacity:.4; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,.3); transition:all 1s ease; }
+      #wallpaper { animation: jj 8s infinite alternate; width:100%; height:100%; transform:scale(1); transition:all 1.3s ease; }
+      @keyframes jj { 0%{transform:scale(1);} 50%{transform:scale(1.2);} 100%{transform:scale(1);} }
 
-      .swiper {
-        width: 100%;
-        height: 100%;
-      }
+      .swiper { width:100%; height:100%; }
 
+      /* Default slide — centered */
       .swiper-slide {
         text-align: center;
         font-size: 18px;
@@ -69,144 +45,142 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        margin-top:-100px;
+        margin-top: -100px;
       }
 
-      p{margin-left:60px;margin-right:60px;text-align:left}
-      input[type="text"] {background: rgba(0, 0, 0, .5);border:2px solid #fff;border-radius: 12px;color:white;padding: 8px;width:170px}
-      textarea {display:block;width:200px;height:80px;margin-bottom:0;background: rgba(0, 0, 0, .5);border:2px solid #fff;border-radius: 12px;color:white;padding: 8px;}
-
-      input[type=range] {
-        -webkit-appearance: none;
-        appearance: none;
-        width: 100%;
-        background: rgba(0, 0, 0, .5);
-        border: 2px solid #fff;
-        border-radius: 12px;
-        height: 10px;
-        outline: none;
+      /* Slide 1: scrollable so countdown never overlaps */
+      .swiper-slide.slide-intro {
+        justify-content: flex-start;
+        overflow-y: auto;
+        overflow-x: hidden;
+        padding: 36px 0 80px 0;
+        margin-top: 0;
+        box-sizing: border-box;
       }
 
-      input[type=range]::-webkit-slider-runnable-track {
-        background: linear-gradient(to right, #FFB6C1 0%, #FFB6C1 var(--progress, 50%), rgba(0,0,0,.5) var(--progress, 50%), rgba(0,0,0,.5) 100%);
-        border-radius: 12px;
-        height: 10px;
-      }
-      input[type=range]::-moz-range-track {
-        background: linear-gradient(to right, #FFB6C1 0%, #FFB6C1 var(--progress, 50%), rgba(0,0,0,.5) var(--progress, 50%), rgba(0,0,0,.5) 100%);
-        border-radius: 12px;
-        height: 10px;
-        border: none;
+      /* Game slides */
+      .swiper-slide.slide-game {
+        justify-content: flex-start;
+        overflow-y: auto;
+        overflow-x: hidden;
+        padding: 28px 0 80px 0;
+        margin-top: 0;
+        box-sizing: border-box;
       }
 
-      input[type=range]::-webkit-slider-thumb {
-        -webkit-appearance: none;
-        appearance: none;
-        width: 18px;
-        height: 18px;
-        background: #fff;
-        border-radius: 50%;
-        cursor: pointer;
-        box-shadow: 0 2px 6px rgba(0,0,0,.5);
-        margin-top: -4px;
-      }
-      input[type=range]::-moz-range-thumb {
-        width: 18px;
-        height: 18px;
-        background: #fff;
-        border-radius: 50%;
-        cursor: pointer;
-        border: none;
-        box-shadow: 0 2px 6px rgba(0,0,0,.5);
-      }
+      p { margin-left:60px; margin-right:60px; text-align:left; }
+      input[type="text"] { background:rgba(0,0,0,.5); border:2px solid #fff; border-radius:12px; color:white; padding:8px; width:170px; }
+      textarea { display:block; width:200px; height:80px; background:rgba(0,0,0,.5); border:2px solid #fff; border-radius:12px; color:white; padding:8px; }
 
-      .swiper-slide img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-      }
+      input[type=range] { -webkit-appearance:none; appearance:none; width:100%; background:rgba(0,0,0,.5); border:2px solid #fff; border-radius:12px; height:10px; outline:none; }
+      input[type=range]::-webkit-slider-runnable-track { background:linear-gradient(to right, #FFB6C1 0%, #FFB6C1 var(--progress,50%), rgba(0,0,0,.5) var(--progress,50%), rgba(0,0,0,.5) 100%); border-radius:12px; height:10px; }
+      input[type=range]::-moz-range-track { background:linear-gradient(to right, #FFB6C1 0%, #FFB6C1 var(--progress,50%), rgba(0,0,0,.5) var(--progress,50%), rgba(0,0,0,.5) 100%); border-radius:12px; height:10px; border:none; }
+      input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; appearance:none; width:18px; height:18px; background:#fff; border-radius:50%; cursor:pointer; box-shadow:0 2px 6px rgba(0,0,0,.5); margin-top:-4px; }
+      input[type=range]::-moz-range-thumb { width:18px; height:18px; background:#fff; border-radius:50%; cursor:pointer; border:none; box-shadow:0 2px 6px rgba(0,0,0,.5); }
 
-      .swiper-pagination{margin-bottom:20vh}
-      .swiper-pagination-bullet-active{background-color: #fff !important;opacity:1 !important}
-      .swiper-pagination-bullet{background-color:rgba(158, 158, 158, 1) !important;}
-      .swiper-button-next, .swiper-button-prev{opacity:0;cursor:none}
-      .swiper-button-next:hover, .swiper-button-prev:hover{opacity:0}
-      .swiper-button-prev{display:none}
-      .swiper-pagination{margin-bottom:25vh}
-      .swiper-pagination-bullet-active{background-color: #fff !important;opacity:1 !important}
-      .swiper-pagination-bullet{background-color:rgba(255,255,255, 1) !important;}
-      .swiper-button-next, .swiper-button-prev{display:none;}
+      .swiper-slide img { display:block; width:100%; height:100%; object-fit:cover; }
+      .swiper-pagination { margin-bottom:25vh; }
+      .swiper-pagination-bullet-active { background-color:#fff !important; opacity:1 !important; }
+      .swiper-pagination-bullet { background-color:rgba(255,255,255,1) !important; }
+      .swiper-button-next, .swiper-button-prev { display:none; }
 
-      .sembunyi{display: none !important;}
-      .stiker{display:flex;justify-content:center;align-items:center;width:88px;height:88px;margin-left:auto;margin-right:auto;box-shadow: 0 4px 30px rgba(255,255,255, 0.3);backdrop-filter: blur(5px);-webkit-backdrop-filter: blur(5px);background: rgba(255, 255, 255, 0.7);border: 2.5px solid rgba(255, 255, 255, 1);border-radius: 50%;padding:10px;margin-bottom:20px;transition:all .75s ease}
-      .stiker img{width:85px;height:85px;border-radius:50%}
-      b.merah{color:red}
-      b.kuning{color:yellow}
-      b.putih{text-shadow:none;padding-left:8px;padding-right:8px;padding-top:2px;padding-bottom:2px;background-color:white;border-radius:12px}
-      .garismerah{border-bottom:2px solid red}
-      .gariskuning{border-bottom:2px solid yellow}
-      p{color:white;font-size:15px;line-height:1.5em;}
-      .scale0{opacity:0;transform: scale(0);transition: all .9s ease;}
-      .scale1{opacity:1;transform: scale(1);transition: all .9s ease;}
-      svg{vertical-align: middle;width: 22px;height: 22px;fill: #fff}
-      .heart-icon {z-index:100;width: 30px;height: 30px;position: fixed;animation: heartMove linear 1;top: -10vh;}
+      .sembunyi { display:none !important; }
+      .stiker { display:flex; justify-content:center; align-items:center; width:80px; height:80px; margin:0 auto 16px auto; box-shadow:0 4px 30px rgba(255,255,255,.3); backdrop-filter:blur(5px); -webkit-backdrop-filter:blur(5px); background:rgba(255,255,255,.7); border:2.5px solid rgba(255,255,255,1); border-radius:50%; padding:10px; transition:all .75s ease; flex-shrink:0; }
+      .stiker img { width:76px; height:76px; border-radius:50%; }
 
-      @keyframes heartMove {
-        0% {transform: translateY(-10vh);}
-        100% {transform: translateY(100vh);}
-      }
-      svg.line{fill: none;stroke: #fff;stroke-width: 2;animation: moving .7s linear infinite alternate;}
-      .spin{animation: spin 3s linear infinite alternate;}
-      @keyframes spin {
-        from {transform: rotate(20deg);}
-        to {transform: rotate(-20deg);}
-      }
-      @keyframes moving {
-        from {transform: translateY(0);}
-        to {transform: translateY(3px);}
-      }
-      .overlay {position: fixed;top: 0;left: 0;width: 100%;height: 100%;display: flex;justify-content: center;align-items: center;background:none;z-index:100;}
-      .loading-message {font-size: 13px;text-shadow: 0px 2px 2px rgba(0, 0, 0, .8);color:white;text-align: center;}
-      .blocklove{display: none;flex-direction: column;justify-content: center;align-items: center;}
-      .lovein{background:#fff;color:#FF0900;border-radius:50%;width:40px;height:40px;padding:10px;font-size:30px;display:flex;align-items:center;text-align:center;justify-content:center;transition:all .3s ease;}
-      .lovein:hover{transform: scale(.9);color:#FF0900;}
-      .lovein svg{stroke:#FF0600;width:30px;height:30px}
+      p { color:white; font-size:15px; line-height:1.5em; }
+      .scale0 { opacity:0; transform:scale(0); transition:all .9s ease; }
+      .scale1 { opacity:1; transform:scale(1); transition:all .9s ease; }
+      svg { vertical-align:middle; width:22px; height:22px; fill:#fff; }
+      .heart-icon { z-index:100; width:30px; height:30px; position:fixed; animation:heartMove linear 1; top:-10vh; }
+      @keyframes heartMove { 0%{transform:translateY(-10vh);} 100%{transform:translateY(100vh);} }
 
-      .blocktext{position:relative;width:100%;height: 370px; overflow: auto;}
-      #Tombol, .tombolLanjut{margin-top:60px;position:relative;opacity:0;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:center;list-style:none;transition:all 1s ease;}
-      #Tombol a, .tombolLanjut a{cursor:pointer;display:inline-flex;align-items:center; margin:0;margin:10px;transition:all .2s ease;padding:10px;outline:0;border:2px solid #ffffff;border-radius:30px;line-height:15px;background:rgba(0,0,0,.3);color:white;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;box-shadow: rgba(255,255,255, 0.15) 0px 7px 29px 0px;z-index:1}
-      .tombolLanjut{opacity:1; margin-top:0;}
-      .tombolLanjut a{padding:6px 8px}
+      svg.line { fill:none; stroke:#fff; stroke-width:2; animation:moving .7s linear infinite alternate; }
+      .spin { animation:spin 3s linear infinite alternate; }
+      @keyframes spin { from{transform:rotate(20deg);} to{transform:rotate(-20deg);} }
+      @keyframes moving { from{transform:translateY(0);} to{transform:translateY(3px);} }
 
-      .swal2-modal > *{font-size:16px;color:white}
-      .swal2-title{line-height:1.3em;font-size:20px;text-align:center;padding:15px 30px 0 30px;}
-      .swal2-timer-progress-bar-container > *{opacity:.7;background:#00B6FF;margin:0 14px}
-      .swal2-modal{background: rgba(0,0,0, .8);backdrop-filter: blur(3px);-webkit-backdrop-filter: blur(3px);box-shadow: 0 4px 30px rgba(255,255,255, 0.3);border: 1px solid rgba(255, 255, 255, 1);border-radius: 12px;max-width:325px;top:-60px;}
-      .swal2-image{background: rgba(255, 255, 255, 0.5);box-shadow: 0 4px 30px rgba(255,255,255, 0.3);backdrop-filter: blur(5px);-webkit-backdrop-filter: blur(5px);border: 1px solid rgba(255, 255, 255, 0.3);border-radius: 50%;padding:10px;}
-      .swal2-styled.swal2-confirm, .swal2-styled.swal2-cancel{position: relative;background-color: #4839eb;color: #fff;border-radius:18px;z-index: 1;transition: all 0.2s;}
+      .overlay { position:fixed; top:0; left:0; width:100%; height:100%; display:flex; justify-content:center; align-items:center; background:none; z-index:100; }
+      .loading-message { font-size:13px; text-shadow:0px 2px 2px rgba(0,0,0,.8); color:white; text-align:center; }
+      .blocklove { display:none; flex-direction:column; justify-content:center; align-items:center; }
+      .lovein { background:#fff; color:#FF0900; border-radius:50%; width:40px; height:40px; padding:10px; font-size:30px; display:flex; align-items:center; text-align:center; justify-content:center; transition:all .3s ease; }
+      .lovein:hover { transform:scale(.9); }
+      .lovein svg { stroke:#FF0600; width:30px; height:30px; }
 
-      canvas{position:absolute;top:0;left:0;width:100%;height:100%;z-index:-1}
+      .blocktext { position:relative; width:100%; height:370px; overflow:auto; }
+      #Tombol, .tombolLanjut { margin-top:60px; position:relative; opacity:0; margin-left:auto; margin-right:auto; display:flex; align-items:center; justify-content:center; list-style:none; transition:all 1s ease; }
+      #Tombol a, .tombolLanjut a { cursor:pointer; display:inline-flex; align-items:center; margin:10px; transition:all .2s ease; padding:10px; outline:0; border:2px solid #ffffff; border-radius:30px; line-height:15px; background:rgba(0,0,0,.3); color:white; font-size:15px; font-weight:700; white-space:nowrap; overflow:hidden; box-shadow:rgba(255,255,255,.15) 0px 7px 29px 0px; z-index:1; }
+      .tombolLanjut { opacity:1; margin-top:8px; }
+      .tombolLanjut a { padding:8px 14px; }
 
-      .cnt-unit{display:flex;flex-direction:column;align-items:center;min-width:52px;}
-      .cnt-num{font-family:'Itim',cursive;font-size:28px;font-weight:700;color:#fff;background:rgba(255,100,150,0.35);border:1.5px solid rgba(255,180,200,0.6);border-radius:12px;padding:4px 10px;line-height:1.2;text-shadow:0 2px 8px rgba(255,50,100,0.5);letter-spacing:2px;min-width:48px;text-align:center;}
-      .cnt-lbl{font-size:10px;color:rgba(255,210,225,0.9);margin-top:4px;letter-spacing:1px;text-transform:uppercase;}
-      .cnt-sep{font-size:26px;color:rgba(255,150,180,0.9);font-weight:700;margin-bottom:14px;animation:pulse-sep .8s infinite alternate;}
-      @keyframes pulse-sep{from{opacity:0.4;}to{opacity:1;}}
-      #countdown-box{animation:fadeInBox 1.2s ease;}
-      @keyframes fadeInBox{from{opacity:0;transform:scale(0.85);}to{opacity:1;transform:scale(1);}}
+      .swal2-modal > * { font-size:16px; color:white; }
+      .swal2-title { line-height:1.3em; font-size:20px; text-align:center; padding:15px 30px 0 30px; }
+      .swal2-timer-progress-bar-container > * { opacity:.7; background:#00B6FF; margin:0 14px; }
+      .swal2-modal { background:rgba(0,0,0,.8); backdrop-filter:blur(3px); -webkit-backdrop-filter:blur(3px); box-shadow:0 4px 30px rgba(255,255,255,.3); border:1px solid rgba(255,255,255,1); border-radius:12px; max-width:325px; top:-60px; }
+      .swal2-image { background:rgba(255,255,255,.5); box-shadow:0 4px 30px rgba(255,255,255,.3); backdrop-filter:blur(5px); -webkit-backdrop-filter:blur(5px); border:1px solid rgba(255,255,255,.3); border-radius:50%; padding:10px; }
+      .swal2-styled.swal2-confirm, .swal2-styled.swal2-cancel { position:relative; background-color:#4839eb; color:#fff; border-radius:18px; z-index:1; transition:all .2s; }
+
+      canvas { position:absolute; top:0; left:0; width:100%; height:100%; z-index:-1; }
+
+      /* ===== COUNTDOWN ===== */
+      .cnt-box { margin:14px auto 0 auto; width:90%; max-width:310px; background:rgba(255,255,255,.12); border:2px solid rgba(255,255,255,.5); border-radius:20px; padding:14px 16px; backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); box-shadow:0 4px 30px rgba(255,100,150,.3); }
+      .cnt-title { font-size:12px; color:rgba(255,220,230,1); margin-bottom:6px; letter-spacing:1px; }
+      .cnt-sub { font-size:11px; color:rgba(255,200,220,.9); margin-bottom:10px; font-style:italic; }
+      .cnt-row { display:flex; justify-content:center; gap:8px; align-items:center; }
+      .cnt-unit { display:flex; flex-direction:column; align-items:center; min-width:48px; }
+      .cnt-num { font-family:'Itim',cursive; font-size:24px; font-weight:700; color:#fff; background:rgba(255,100,150,.35); border:1.5px solid rgba(255,180,200,.6); border-radius:10px; padding:3px 8px; line-height:1.2; text-shadow:0 2px 8px rgba(255,50,100,.5); letter-spacing:2px; min-width:44px; text-align:center; }
+      .cnt-lbl { font-size:9px; color:rgba(255,210,225,.9); margin-top:3px; letter-spacing:1px; text-transform:uppercase; }
+      .cnt-sep { font-size:22px; color:rgba(255,150,180,.9); font-weight:700; margin-bottom:12px; animation:pulseSep .8s infinite alternate; }
+      @keyframes pulseSep { from{opacity:.4;} to{opacity:1;} }
+      .cnt-foot { font-size:10px; color:rgba(255,200,220,.8); margin-top:8px; }
+
+      /* ===== GAME COMMON ===== */
+      .game-box { width:90%; max-width:320px; margin:0 auto; }
+      .game-title { font-size:19px; font-weight:700; margin-bottom:10px; }
+      .game-sub { font-size:13px; color:rgba(255,220,230,.9); margin-bottom:14px; }
+      .game-result { font-size:15px; color:#FFD6E7; margin-top:10px; min-height:24px; font-weight:700; animation:fadeIn .5s ease; }
+      @keyframes fadeIn { from{opacity:0;transform:translateY(6px);} to{opacity:1;transform:translateY(0);} }
+      .lanjut-btn { margin-top:14px; display:none; }
+      .lanjut-btn.show { display:flex; justify-content:center; }
+      .lanjut-btn a { cursor:pointer; display:inline-flex; align-items:center; padding:10px 20px; border:2px solid #fff; border-radius:30px; background:rgba(0,0,0,.3); color:white; font-size:15px; font-weight:700; box-shadow:rgba(255,255,255,.15) 0px 7px 29px 0px; }
+
+      /* GAME 1 — Heart Tap */
+      .heart-tap-wrap { position:relative; margin:0 auto; width:130px; height:130px; }
+      #big-heart { font-size:90px; cursor:pointer; user-select:none; animation:heartBounce .8s ease infinite alternate; display:block; line-height:1; transition:transform .05s; }
+      #big-heart:active { transform:scale(.88); }
+      @keyframes heartBounce { from{transform:scale(1);} to{transform:scale(1.12);} }
+      .tap-counter { font-size:32px; font-weight:700; margin:8px 0 4px 0; }
+      .tap-timer { font-size:14px; color:rgba(255,200,220,.9); }
+      .tap-mini { position:fixed; pointer-events:none; font-size:22px; z-index:999; animation:miniFloat 1s ease forwards; }
+      @keyframes miniFloat { 0%{opacity:1;transform:translateY(0) scale(1);} 100%{opacity:0;transform:translateY(-60px) scale(.5);} }
+
+      /* GAME 2 — Bucin Quiz */
+      .quiz-q { font-size:16px; font-weight:700; margin-bottom:12px; min-height:40px; }
+      .quiz-opts { display:flex; flex-direction:column; gap:8px; width:100%; }
+      .quiz-btn { cursor:pointer; padding:10px 14px; border:2px solid rgba(255,255,255,.7); border-radius:14px; background:rgba(255,255,255,.1); color:white; font-family:'Itim',cursive; font-size:14px; text-align:left; transition:all .2s; }
+      .quiz-btn:active { transform:scale(.97); }
+      .quiz-btn.correct { background:rgba(50,200,100,.35); border-color:rgba(100,255,150,.8); }
+      .quiz-btn.wrong { background:rgba(200,60,60,.35); border-color:rgba(255,100,100,.8); }
+      .quiz-progress { font-size:12px; color:rgba(255,200,220,.8); margin-bottom:10px; }
+      .quiz-feedback { font-size:14px; color:#FFD6E7; margin-top:8px; min-height:20px; font-style:italic; }
+
+      /* GAME 3 — Star Catch */
+      .star-area { position:relative; width:100%; height:220px; overflow:hidden; border:2px solid rgba(255,255,255,.3); border-radius:16px; background:rgba(255,255,255,.05); }
+      .star-item { position:absolute; font-size:32px; cursor:pointer; user-select:none; transition:transform .1s; animation:starFloat linear infinite; }
+      .star-item:active { transform:scale(1.3); }
+      .star-item.caught { animation:starCatch .3s ease forwards; pointer-events:none; }
+      @keyframes starFloat { 0%{transform:translateY(0) rotate(0deg);} 50%{transform:translateY(-14px) rotate(15deg);} 100%{transform:translateY(0) rotate(0deg);} }
+      @keyframes starCatch { 0%{transform:scale(1);opacity:1;} 100%{transform:scale(2.5);opacity:0;} }
+      .star-count { font-size:18px; margin-top:8px; }
     </style>
   </head>
   <body>
     <audio src="https://raw.githubusercontent.com/tmctomystudio26/github.musik.io/main/Cutt%20-%20Bukti%20%E2%80%93%20Virgoun%20Cover%20by%20PI7U_2.mp3" id="linkmp3" class="sembunyi" loop></audio>
+
     <div class="overlay">
-      <div class="loading-message">
-        Haloo ictliku cayangg
-        <br />
-        Tunggu dulu ya Billa sayang.. 💗🥰😘😘
-      </div>
+      <div class="loading-message">Haloo ictliku cayangg<br />Tunggu dulu ya Billa sayang.. 💗🥰😘😘</div>
       <div id="loveIn" class="blocklove">
-        <a href="https://hbd.feeldream.id" target="_blank" class="lovein">
+        <a class="lovein">
           <svg class="line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <g transform="translate(2.550170, 3.550158)">
               <path d="M0.371729633,8.89614246 C-0.701270367,5.54614246 0.553729633,1.38114246 4.07072963,0.249142462 C5.92072963,-0.347857538 8.20372963,0.150142462 9.50072963,1.93914246 C10.7237296,0.0841424625 13.0727296,-0.343857538 14.9207296,0.249142462 C18.4367296,1.38114246 19.6987296,5.54614246 18.6267296,8.89614246 C16.9567296,14.2061425 11.1297296,16.9721425 9.50072963,16.9721425 C7.87272963,16.9721425 2.09772963,14.2681425 0.371729633,8.89614246 Z"></path>
@@ -217,30 +191,30 @@
         <p id="ket">Sentuh LOVE ya sayang ya!</p>
       </div>
     </div>
+
     <div id="bodyblur">
       <img src="https://raw.githubusercontent.com/tmctomystudio26/github.musik.io/main/1765657865941.jpg" id="wallpaper" />
     </div>
-    <div style="position: fixed; bottom: 10px; right: 10px; opacity: 0.6; font-size: 10px; color: white; z-index: 1000; pointer-events: none; text-shadow: 1px 1px 2px black;">
-      Tomi 💗❤️ Billa Sayang
-    </div>
-    <!-- Swiper -->
+    <div style="position:fixed;bottom:10px;right:10px;opacity:.6;font-size:10px;color:white;z-index:1000;pointer-events:none;text-shadow:1px 1px 2px black;">Tomi 💗❤️ Billa Sayang</div>
+
     <div class="swiper mySwiper">
       <div class="swiper-wrapper">
-        <!-- Slide 1 -->
-        <div class="swiper-slide">
+
+        <!-- ===== SLIDE 1: INTRO + COUNTDOWN ===== -->
+        <div class="swiper-slide slide-intro">
           <div id="stiker1" class="scale0 stiker">
             <img src="https://htmlku.com/0/panda/panah.gif" />
           </div>
-          <h1 id="teks1" class="scale0 itim" style="font-size: 22px;">
+          <h1 id="teks1" class="scale0 itim" style="font-size:20px;margin:0 0 0 0;padding:0 20px;">
             Alooo Billa cayang, <br />istriku yang cantik 😍
             <br /><br />
-            <span style="font-size:17px;font-weight:400;">Cuamimu ini mau nanya nich 😘<br/>Tapi dulu lihat ini ya sayang... 🥰</span>
+            <span style="font-size:16px;font-weight:400;">Cuamimu ini mau nanya nich 😘<br/>Tapi dulu lihat ini ya sayang... 🥰</span>
           </h1>
-          <!-- Countdown Timer -->
-          <div id="countdown-box" style="margin:18px auto 0 auto;max-width:320px;background:rgba(255,255,255,0.12);border:2px solid rgba(255,255,255,0.5);border-radius:20px;padding:16px 20px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 30px rgba(255,100,150,0.3);">
-            <div style="font-size:13px;color:rgba(255,220,230,1);margin-bottom:10px;letter-spacing:1px;">💗 Kita bersama sejak 15 September 2025 💗</div>
-            <div style="font-size:12px;color:rgba(255,200,220,0.9);margin-bottom:12px;font-style:italic;">Happy 8 Month Anniversary Billa Sayangku ❤️</div>
-            <div style="display:flex;justify-content:center;gap:10px;align-items:center;">
+
+          <div class="cnt-box scale0" id="countdown-box">
+            <div class="cnt-title">💗 Kita bersama sejak 15 September 2025 💗</div>
+            <div class="cnt-sub">Happy 8 Month Anniversary Billa Sayangku ❤️</div>
+            <div class="cnt-row">
               <div class="cnt-unit">
                 <div class="cnt-num" id="cnt-days">000</div>
                 <div class="cnt-lbl">Hari</div>
@@ -261,151 +235,170 @@
                 <div class="cnt-lbl">Detik</div>
               </div>
             </div>
-            <div style="font-size:11px;color:rgba(255,200,220,0.8);margin-top:10px;">🌹 setiap detiknya berarti buat aku sayang 🌹</div>
+            <div class="cnt-foot">🌹 setiap detiknya berarti buat aku sayang 🌹</div>
           </div>
+
           <div id="Tombol1" class="scale0 tombolLanjut">
             <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
           </div>
         </div>
-        <!-- Slide 2 -->
+
+        <!-- ===== SLIDE 2: Range Baik ===== -->
         <div class="swiper-slide">
-          <div id="stiker2" class="scale0 stiker">
-            <img src="https://htmlku.com/0/panda/pusn.gif" />
-          </div>
-          <h1 id="teks2" class="scale0 itim" style="font-size: 19px;">
-            Seberapa <b>Baik</b> Aku? 🫢
-            <br /><br />
+          <div id="stiker2" class="scale0 stiker"><img src="https://htmlku.com/0/panda/pusn.gif" /></div>
+          <h1 id="teks2" class="scale0 itim" style="font-size:19px;">
+            Seberapa <b>Baik</b> Aku? 🫢<br /><br />
             <div style="position:relative;display:inline-block;width:220px;">
-              <input type="range" id="iteks2" name="iteks2" min="0" max="100" step="10" value="50" style="width:100%;-webkit-appearance:none;appearance:none;background:rgba(0,0,0,.5);border:1px solid #fff;border-radius:12px;height:10px;outline:none;margin-bottom:20px" />
+              <input type="range" id="iteks2" min="0" max="100" step="10" value="50" />
               <span id="rangeValue2" style="position:absolute;top:18px;left:50%;transform:translateX(-50%);font-size:13px;color:#fff;pointer-events:none;white-space:nowrap;">50%</span>
             </div>
           </h1>
-          <div id="Tombol2" class="scale0 tombolLanjut">
-            <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
-          </div>
+          <div id="Tombol2" class="scale0 tombolLanjut"><a onclick="swiper.slideNext()">Lanjut 👉🏻</a></div>
         </div>
-        <!-- Slide 3 -->
+
+        <!-- ===== SLIDE 3: Range Bandel ===== -->
         <div class="swiper-slide">
-          <div id="stiker3" class="scale0 stiker">
-            <img src="https://htmlku.com/0/panda/cubit.gif" />
-          </div>
-          <h1 id="teks3" class="scale0 itim" style="font-size: 19px;">
-            Seberapa <b>Bandel</b> Aku? 😆
-            <br /><br />
+          <div id="stiker3" class="scale0 stiker"><img src="https://htmlku.com/0/panda/cubit.gif" /></div>
+          <h1 id="teks3" class="scale0 itim" style="font-size:19px;">
+            Seberapa <b>Bandel</b> Aku? 😆<br /><br />
             <div style="position:relative;display:inline-block;width:220px;">
-              <input type="range" id="iteks3" name="iteks3" min="0" max="100" step="10" value="50" style="width:100%;-webkit-appearance:none;appearance:none;background:rgba(0,0,0,.5);border:1px solid #fff;border-radius:12px;height:10px;outline:none;margin-bottom:20px" />
+              <input type="range" id="iteks3" min="0" max="100" step="10" value="50" />
               <span id="rangeValue3" style="position:absolute;top:18px;left:50%;transform:translateX(-50%);font-size:13px;color:#fff;pointer-events:none;white-space:nowrap;">50%</span>
             </div>
           </h1>
-          <div id="Tombol3" class="scale0 tombolLanjut">
-            <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
-          </div>
+          <div id="Tombol3" class="scale0 tombolLanjut"><a onclick="swiper.slideNext()">Lanjut 👉🏻</a></div>
         </div>
-        <!-- Slide 4 -->
+
+        <!-- ===== SLIDE 4: Range Nyebelin ===== -->
         <div class="swiper-slide">
-          <div id="stiker4" class="scale0 stiker">
-            <img src="https://htmlku.com/0/panda/sinisini.gif" />
-          </div>
-          <h1 id="teks4" class="scale0 itim" style="font-size: 18px;">
-            Seberapa <b>Nyebelin</b> Aku? 😝
-            <br /><br />
+          <div id="stiker4" class="scale0 stiker"><img src="https://htmlku.com/0/panda/sinisini.gif" /></div>
+          <h1 id="teks4" class="scale0 itim" style="font-size:18px;">
+            Seberapa <b>Nyebelin</b> Aku? 😝<br /><br />
             <div style="position:relative;display:inline-block;width:220px;">
-              <input type="range" id="iteks4" name="iteks4" min="0" max="100" step="10" value="50" style="width:100%;-webkit-appearance:none;appearance:none;background:rgba(0,0,0,.5);border:1px solid #fff;border-radius:12px;height:10px;outline:none;margin-bottom:20px" />
+              <input type="range" id="iteks4" min="0" max="100" step="10" value="50" />
               <span id="rangeValue4" style="position:absolute;top:18px;left:50%;transform:translateX(-50%);font-size:13px;color:#fff;pointer-events:none;white-space:nowrap;">50%</span>
             </div>
           </h1>
-          <div id="Tombol4" class="scale0 tombolLanjut">
-            <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
-          </div>
+          <div id="Tombol4" class="scale0 tombolLanjut"><a onclick="swiper.slideNext()">Lanjut 👉🏻</a></div>
         </div>
-        <!-- Slide 5 -->
+
+        <!-- ===== SLIDE 5: Range Nakal ===== -->
         <div class="swiper-slide">
-          <div id="stiker5" class="scale0 stiker">
-            <img src="https://feeldreams.github.io/smprt.gif" />
-          </div>
-          <h1 id="teks5" class="scale0 itim" style="font-size: 19px;">
-            Seberapa <b>Nakal</b> Aku? 🙄
-            <br /><br />
+          <div id="stiker5" class="scale0 stiker"><img src="https://feeldreams.github.io/smprt.gif" /></div>
+          <h1 id="teks5" class="scale0 itim" style="font-size:19px;">
+            Seberapa <b>Nakal</b> Aku? 🙄<br /><br />
             <div style="position:relative;display:inline-block;width:220px;">
-              <input type="range" id="iteks5" name="iteks5" min="0" max="100" step="10" value="50" style="width:100%;-webkit-appearance:none;appearance:none;background:rgba(0,0,0,.5);border:1px solid #fff;border-radius:12px;height:10px;outline:none;margin-bottom:20px" />
+              <input type="range" id="iteks5" min="0" max="100" step="10" value="50" />
               <span id="rangeValue5" style="position:absolute;top:18px;left:50%;transform:translateX(-50%);font-size:13px;color:#fff;pointer-events:none;white-space:nowrap;">50%</span>
             </div>
           </h1>
-          <div id="Tombol5" class="scale0 tombolLanjut">
-            <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
-          </div>
+          <div id="Tombol5" class="scale0 tombolLanjut"><a onclick="swiper.slideNext()">Lanjut 👉🏻</a></div>
         </div>
-        <!-- Slide 6 -->
+
+        <!-- ===== SLIDE 6: Range Ganteng ===== -->
         <div class="swiper-slide">
-          <div id="stiker6" class="scale0 stiker">
-            <img src="https://htmlku.com/0/panda/ciumin.gif" />
-          </div>
-          <h1 id="teks6" class="scale0 itim" style="font-size: 18px;">
-            Seberapa <b>Ganteng</b> Aku? 😋😎
-            <br /><br />
+          <div id="stiker6" class="scale0 stiker"><img src="https://htmlku.com/0/panda/ciumin.gif" /></div>
+          <h1 id="teks6" class="scale0 itim" style="font-size:18px;">
+            Seberapa <b>Ganteng</b> Aku? 😋😎<br /><br />
             <div style="position:relative;display:inline-block;width:220px;">
-              <input type="range" id="iteks6" name="iteks6" min="0" max="100" step="10" value="50" style="width:100%;-webkit-appearance:none;appearance:none;background:rgba(0,0,0,.5);border:1px solid #fff;border-radius:12px;height:10px;outline:none;margin-bottom:20px" />
+              <input type="range" id="iteks6" min="0" max="100" step="10" value="50" />
               <span id="rangeValue6" style="position:absolute;top:18px;left:50%;transform:translateX(-50%);font-size:13px;color:#fff;pointer-events:none;white-space:nowrap;">50%</span>
             </div>
           </h1>
-          <div id="Tombol6" class="scale0 tombolLanjut">
-            <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
-          </div>
+          <div id="Tombol6" class="scale0 tombolLanjut"><a onclick="swiper.slideNext()">Lanjut 👉🏻</a></div>
         </div>
-        <!-- Slide 7 -->
+
+        <!-- ===== SLIDE 7: Range Sayang ===== -->
         <div class="swiper-slide">
-          <div id="stiker7" class="scale0 stiker">
-            <img src="https://htmlku.com/0/panda/cilukba.gif" />
-          </div>
-          <h1 id="teks7" class="scale0 itim" style="font-size: 18px;">
-            Seberapa Kamu <b>Sayangg</b> Aku? 🫣🥰
-            <br /><br />
+          <div id="stiker7" class="scale0 stiker"><img src="https://htmlku.com/0/panda/cilukba.gif" /></div>
+          <h1 id="teks7" class="scale0 itim" style="font-size:18px;">
+            Seberapa Kamu <b>Sayangg</b> Aku? 🫣🥰<br /><br />
             <div style="position:relative;display:inline-block;width:220px;">
-              <input type="range" id="iteks7" name="iteks7" min="0" max="100" step="10" value="50" style="width:100%;-webkit-appearance:none;appearance:none;background:rgba(0,0,0,.5);border:1px solid #fff;border-radius:12px;height:10px;outline:none;margin-bottom:20px" />
+              <input type="range" id="iteks7" min="0" max="100" step="10" value="50" />
               <span id="rangeValue7" style="position:absolute;top:18px;left:50%;transform:translateX(-50%);font-size:13px;color:#fff;pointer-events:none;white-space:nowrap;">50%</span>
             </div>
           </h1>
-          <div id="Tombol7" class="scale0 tombolLanjut">
-            <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
-          </div>
+          <div id="Tombol7" class="scale0 tombolLanjut"><a onclick="swiper.slideNext()">Lanjut 👉🏻</a></div>
         </div>
-        <!-- Slide 8 -->
+
+        <!-- ===== SLIDE 8: Text input sayang ===== -->
         <div class="swiper-slide">
-          <div id="stiker8" class="scale0 stiker">
-            <img src="https://feeldreams.github.io/mndkat.gif" />
-          </div>
-          <h1 id="teks8" class="scale0 itim" style="font-size: 19px;">
-            Kamu tetep sayang aku kan<br />walau aku bandel dan ngeyel? 🥺🫣
-            <br /><br />
-            <input type="text" id="iteks8" name="iteks8" placeholder="..." />
+          <div id="stiker8" class="scale0 stiker"><img src="https://feeldreams.github.io/mndkat.gif" /></div>
+          <h1 id="teks8" class="scale0 itim" style="font-size:19px;">
+            Kamu tetep sayang aku kan<br />walau aku bandel dan ngeyel? 🥺🫣<br /><br />
+            <input type="text" id="iteks8" placeholder="..." />
           </h1>
-          <div id="Tombol8" class="scale0 tombolLanjut">
-            <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
-          </div>
+          <div id="Tombol8" class="scale0 tombolLanjut"><a onclick="swiper.slideNext()">Lanjut 👉🏻</a></div>
         </div>
-        <!-- Slide 9 -->
+
+        <!-- ===== SLIDE 9: Textarea pesan ===== -->
         <div class="swiper-slide">
-          <div id="stiker9" class="scale0 stiker">
-            <img src="https://htmlku.com/0/panda/ciumpipi.gif" />
-          </div>
-          <h1 id="teks9" class="scale0 itim" style="font-size: 19px;">
-            Tolong Tulis Pesan Buat Aku Ya Billa Sayangku 😘🫣
-            <br /><br />
-            <textarea id="iteks9" name="iteks9" rows="4" cols="50" placeholder="..." style="margin: 0 auto; display: block;"></textarea>
+          <div id="stiker9" class="scale0 stiker"><img src="https://htmlku.com/0/panda/ciumpipi.gif" /></div>
+          <h1 id="teks9" class="scale0 itim" style="font-size:19px;">
+            Tolong Tulis Pesan Buat Aku Ya Billa Sayangku 😘🫣<br /><br />
+            <textarea id="iteks9" rows="4" cols="50" placeholder="..." style="margin:0 auto;display:block;"></textarea>
           </h1>
-          <div id="Tombol9" class="scale0 tombolLanjut">
-            <a onclick="swiper.slideNext()">Lanjut 👉🏻</a>
+          <div id="Tombol9" class="scale0 tombolLanjut"><a onclick="swiper.slideNext()">Lanjut 👉🏻</a></div>
+        </div>
+
+        <!-- ===== GAME 1 (SLIDE 10): Ketuk Hati! ===== -->
+        <div class="swiper-slide slide-game">
+          <div id="stiker10" class="scale0 stiker"><img src="https://htmlku.com/0/panda/terlope2.gif" /></div>
+          <div id="teks10" class="scale0 game-box" style="text-align:center;">
+            <div class="game-title">🎮 Game 1: Ketuk Hati! 💗</div>
+            <div class="game-sub">Ketuk hati sebanyak-banyaknya dalam <b>8 detik</b>!<br/>Makin banyak = makin bucin 😂</div>
+            <div id="g1-timer-display" style="font-size:15px;color:rgba(255,200,220,.9);margin-bottom:8px;">Siap? Tekan hati untuk mulai! ⬇️</div>
+            <div class="heart-tap-wrap" style="margin:0 auto;">
+              <span id="big-heart" onclick="tapHeart(event)">💗</span>
+            </div>
+            <div class="tap-counter" id="g1-count">0</div>
+            <div class="tap-timer" id="g1-timer">ketukan</div>
+            <div class="game-result" id="g1-result"></div>
+          </div>
+          <div class="lanjut-btn" id="Tombol10">
+            <a onclick="swiper.slideNext()">Lanjut ke Game 2 👉🏻</a>
           </div>
         </div>
-        <!-- Slide Terakhir -->
+
+        <!-- ===== GAME 2 (SLIDE 11): Kuis Bucin ===== -->
+        <div class="swiper-slide slide-game">
+          <div id="stiker11" class="scale0 stiker"><img src="https://htmlku.com/0/panda/pusn.gif" /></div>
+          <div id="teks11" class="scale0 game-box" style="text-align:center;">
+            <div class="game-title">🧠 Game 2: Kuis Bucin! 💕</div>
+            <div class="quiz-progress" id="g2-progress">Pertanyaan 1 dari 3</div>
+            <div class="quiz-q" id="g2-question">Loading...</div>
+            <div class="quiz-opts" id="g2-opts"></div>
+            <div class="quiz-feedback" id="g2-feedback"></div>
+          </div>
+          <div class="lanjut-btn" id="Tombol11">
+            <a onclick="swiper.slideNext()">Lanjut ke Game 3 👉🏻</a>
+          </div>
+        </div>
+
+        <!-- ===== GAME 3 (SLIDE 12): Tangkap Bintang ===== -->
+        <div class="swiper-slide slide-game">
+          <div id="stiker12" class="scale0 stiker"><img src="https://htmlku.com/0/panda/sinisini.gif" /></div>
+          <div id="teks12" class="scale0 game-box" style="text-align:center;">
+            <div class="game-title">⭐ Game 3: Tangkap Bintang!</div>
+            <div class="game-sub">Tangkap semua <b>8 bintang</b> buat aku ya sayang! 🥺</div>
+            <div class="star-area" id="star-area"></div>
+            <div class="star-count" id="g3-count">⭐ 0 / 8 tertangkap</div>
+            <div class="game-result" id="g3-result"></div>
+          </div>
+          <div class="lanjut-btn" id="Tombol12">
+            <a onclick="swiper.slideNext()">Lanjut ke Pesan 💌</a>
+          </div>
+        </div>
+
+        <!-- ===== SLIDE TERAKHIR (13): Surat Cinta ===== -->
         <div class="swiper-slide">
-          <div id="stiker10" class="scale0 stiker" style="margin-top:180px">
+          <div id="stiker13" class="scale0 stiker" style="margin-top:180px">
             <img id="stiker12a" src="https://htmlku.com/0/panda/terlope2.gif" />
             <img id="stiker12b" class="sembunyi" src="https://feeldreams.github.io/emawh.gif" />
           </div>
-          <div style="font-size:12px; color:rgba(255,255,255,0.7); margin-top: 10px; margin-bottom: 0px;">(Scroll Ke Bawah dan Ke Atas<br />Untuk Melihat Semua Teksnya ya Sayang)</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:10px;margin-bottom:0;">(Scroll Ke Bawah dan Ke Atas<br />Untuk Melihat Semua Teksnya ya Sayang)</div>
           <div id="scroll-container" class="blocktext" style="margin-top:10px">
-            <p id="teks10" class="itim" style="font-size:17px;text-align:left;margin:0 55px 0 40px">
+            <p id="teks13" class="itim" style="font-size:17px;text-align:left;margin:0 55px 0 40px">
               <b>
               <span style="font-size:20px">Yeaayy!! 🥳</span>
               <br /><br />
@@ -441,263 +434,390 @@
               Makasih ya sayang sudah bertahan, meski perjalanan hidup kamu berat.<br />
               Aku berterima kasih banyak buat kamu.<br />
               Aku harap aku bisa selalu ada di hidup kamu… dan kita bersatu sampai akhir hayat.... Aamiin<br /><br />
-              Billa sayang,,,, maaciee 8 bulan berharganya semoga kita bersama terus selamanya...<br /> Sayang,,, btw klo udah baca semuanya, tolong klik tombol kirim dibawah ya sayang ya.... Maaciee.... I love you Mwahhhhhhhh 😘😘😘😍😍💗💗❤️
+              Billa sayang,,,, maaciee 8 bulan berharganya semoga kita bersama terus selamanya...<br />
+              Sayang,,, btw klo udah baca semuanya, tolong klik tombol kirim dibawah ya sayang ya.... Maaciee.... I love you Mwahhhhhhhh 😘😘😘😍😍💗💗❤️
               </b>
             </p>
-            <!-- Tombol Kirim Pesan -->
             <div id="Tombol">
               <a id="By" onclick="fungsimau()">💌 Kirim</a>
             </div>
           </div>
           <canvas id="game-canvas"></canvas>
         </div>
+
       </div>
       <div class="swiper-button-next"></div>
       <div class="swiper-button-prev"></div>
       <div class="swiper-pagination"></div>
     </div>
-    <!-- Swiper JS -->
+
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script>
-      var teksSekarang = 1;var ftom=0;var pesanwhatsapp = "";const body = document.querySelector("body"); audio = new Audio('' + linkmp3.src); audio.loop = true; audio.addEventListener('ended', function() { this.currentTime = 0; this.play(); }, false);
+      /* ===================================================
+         CORE SETUP
+      =================================================== */
+      var teksSekarang = 1;
+      var ftom = 0;
+      var pesanwhatsapp = "";
+      var audio = new Audio(linkmp3.src);
+      audio.loop = true;
+      audio.addEventListener('ended', function(){ this.currentTime = 0; this.play(); }, false);
+
       var swiper = new Swiper(".mySwiper", {
-        pagination: {
-          el: ".swiper-pagination",
-          dynamicBullets: true,
-        },
+        pagination: { el: ".swiper-pagination", dynamicBullets: true },
         allowTouchMove: false,
         on: {
-          slideChange: function () {
-            var currentIndex = swiper.activeIndex;
+          slideChange: function() {
             teksSekarang++;
-            teksScale = document.querySelector('#teks' + teksSekarang);
-            stikerScale = document.querySelector('#stiker' + teksSekarang);
-            tombolScale = document.querySelector('#Tombol' + teksSekarang);
+            var teksEl   = document.querySelector('#teks'   + teksSekarang);
+            var stikerEl = document.querySelector('#stiker' + teksSekarang);
+            var tombolEl = document.querySelector('#Tombol' + teksSekarang);
+
             setTimeout(function(){
-              teksScale.classList.add("scale1");
-              stikerScale.classList.add("scale1");
-              if(tombolScale){tombolScale.classList.add("scale1");}
-              if(teksSekarang == 10){
-                pesanwhatsapp="Aloo%20Cuamiiku%20Sayang%2C%20Ini%20Dari%20Aku%20Ya%20%F0%9F%A5%B0%F0%9F%A4%AD%F0%9F%98%98%0A%0ABaik%3A%20" + rangeValue2.textContent + "25%F0%9F%AB%A2%0ARandom%3A%20" + rangeValue3.textContent + "25%F0%9F%A4%AA%0AGaje%3A%20" + rangeValue4.textContent + "25%F0%9F%98%9D%0ANakal%3A%20" + rangeValue5.textContent + "25%F0%9F%A4%AC%0APerhatian%3A%20" + rangeValue6.textContent + "25%F0%9F%98%8B%0AAku%20Sayang%20Kamu%3A%20" + rangeValue7.textContent + "25%F0%9F%98%BB%F0%9F%92%90%0AWalau%20bandel%2C%20aku%20tetep%20sayang%20kamu%3A%20" + iteks8.value + "%F0%9F%98%8B%F0%9F%A4%8C%F0%9F%8F%BB%0APesan%20buat%20Kamu%3A%20" + iteks9.value;
-                katanimasi()
+              if (teksEl)   teksEl.classList.add("scale1");
+              if (stikerEl) stikerEl.classList.add("scale1");
+              if (tombolEl) tombolEl.classList.add("scale1");
+
+              // Trigger game init on enter
+              if (teksSekarang === 10) initGame1();
+              if (teksSekarang === 11) initGame2();
+              if (teksSekarang === 12) initGame3();
+
+              // Final slide: build WhatsApp message + start typewriter
+              if (teksSekarang === 13) {
+                pesanwhatsapp = "Aloo%20Cuamiiku%20Sayang%2C%20Ini%20Dari%20Aku%20Ya%20%F0%9F%A5%B0%F0%9F%A4%AD%F0%9F%98%98%0A%0ABaik%3A%20"
+                  + rangeValue2.textContent + "%0ARandom%3A%20" + rangeValue3.textContent
+                  + "%0AGaje%3A%20"         + rangeValue4.textContent
+                  + "%0ANakal%3A%20"        + rangeValue5.textContent
+                  + "%0APerhatian%3A%20"    + rangeValue6.textContent
+                  + "%0AAku%20Sayang%20Kamu%3A%20" + rangeValue7.textContent
+                  + "%0AWalau%20bandel%2C%20aku%20tetep%20sayang%20kamu%3A%20" + encodeURIComponent(iteks8.value)
+                  + "%0APesan%20buat%20Kamu%3A%20"  + encodeURIComponent(iteks9.value);
+                katanimasi();
               }
             }, 50);
-          },
+          }
         },
-        navigation: {nextEl: ".swiper-button-next",prevEl: ".swiper-button-prev",},
+        navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" }
       });
 
-      document.getElementById('iteks2').addEventListener('input', function() {
-        const val = this.value;
-        const percent = (val - this.min) / (this.max - this.min) * 100;
-        const thumbPos = (val / 100) * (this.offsetWidth - 18);
-        const label = document.getElementById('rangeValue2');
-        label.textContent = val + '%';
-        label.style.left = (thumbPos + 9) + 'px';
-        this.style.setProperty('--progress', percent + '%');
-      });
-
-      document.getElementById('iteks3').addEventListener('input', function() {
-        const val = this.value;
-        const percent = (val - this.min) / (this.max - this.min) * 100;
-        const thumbPos = (val / 100) * (this.offsetWidth - 18);
-        const label = document.getElementById('rangeValue3');
-        label.textContent = val + '%';
-        label.style.left = (thumbPos + 9) + 'px';
-        this.style.setProperty('--progress', percent + '%');
-      });
-
-      document.getElementById('iteks4').addEventListener('input', function() {
-        const val = this.value;
-        const percent = (val - this.min) / (this.max - this.min) * 100;
-        const thumbPos = (val / 100) * (this.offsetWidth - 18);
-        const label = document.getElementById('rangeValue4');
-        label.textContent = val + '%';
-        label.style.left = (thumbPos + 9) + 'px';
-        this.style.setProperty('--progress', percent + '%');
-      });
-
-      document.getElementById('iteks5').addEventListener('input', function() {
-        const val = this.value;
-        const percent = (val - this.min) / (this.max - this.min) * 100;
-        const thumbPos = (val / 100) * (this.offsetWidth - 18);
-        const label = document.getElementById('rangeValue5');
-        label.textContent = val + '%';
-        label.style.left = (thumbPos + 9) + 'px';
-        this.style.setProperty('--progress', percent + '%');
-      });
-
-      document.getElementById('iteks6').addEventListener('input', function() {
-        const val = this.value;
-        const percent = (val - this.min) / (this.max - this.min) * 100;
-        const thumbPos = (val / 100) * (this.offsetWidth - 18);
-        const label = document.getElementById('rangeValue6');
-        label.textContent = val + '%';
-        label.style.left = (thumbPos + 9) + 'px';
-        this.style.setProperty('--progress', percent + '%');
-      });
-
-      document.getElementById('iteks7').addEventListener('input', function() {
-        const val = this.value;
-        const percent = (val - this.min) / (this.max - this.min) * 100;
-        const thumbPos = (val / 100) * (this.offsetWidth - 18);
-        const label = document.getElementById('rangeValue7');
-        label.textContent = val + '%';
-        label.style.left = (thumbPos + 9) + 'px';
-        this.style.setProperty('--progress', percent + '%');
-      });
-
-      varteks = teks10.innerHTML; teks10.innerHTML = "";
-      function katanimasi(){
-        new TypeIt("#teks10", {
-          strings: ["" + varteks], startDelay: 250, speed: 22, cursor: true,
-          afterComplete: function(){
-            teks10.innerHTML = varteks;
-            Tombol.style="opacity:1;transform: scale(1);";ftom=1;
-            mulaiKelopak('game-canvas');
-          },
-        }).go();
+      /* ===================================================
+         RANGE SLIDERS
+      =================================================== */
+      function bindRange(id, labelId) {
+        document.getElementById(id).addEventListener('input', function() {
+          var val = this.value;
+          var pct = (val - this.min) / (this.max - this.min) * 100;
+          var thumbPos = (val / 100) * (this.offsetWidth - 18);
+          var lbl = document.getElementById(labelId);
+          lbl.textContent = val + '%';
+          lbl.style.left = (thumbPos + 9) + 'px';
+          this.style.setProperty('--progress', pct + '%');
+        });
       }
+      bindRange('iteks2','rangeValue2');
+      bindRange('iteks3','rangeValue3');
+      bindRange('iteks4','rangeValue4');
+      bindRange('iteks5','rangeValue5');
+      bindRange('iteks6','rangeValue6');
+      bindRange('iteks7','rangeValue7');
 
-      let animationFrameId;
-      function mulaiKelopak(canvasId) {
-        const canvas = document.getElementById(canvasId);
-        if (!canvas) return;
-        const ctx = canvas.getContext('2d');
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        const kelopak = Array.from({ length: 20 }, () => ({
-          x: Math.random() * canvas.width,
-          y: Math.random() * canvas.height,
-          radius: Math.random() * 5 + 2,
-          speed: Math.random() * 0.5 + 1
-        }));
-        function gambarKelopak() {
-          ctx.clearRect(0, 0, canvas.width, canvas.height);
-          kelopak.forEach(petal => {
-            ctx.beginPath();
-            ctx.arc(petal.x, petal.y, petal.radius, 0, Math.PI * 2);
-            ctx.fillStyle = 'rgba(255,255,255, 0.2)';
-            ctx.fill();
-            petal.y += petal.speed;
-            if (petal.y > canvas.height) petal.y = -petal.radius;
-            petal.x += Math.sin(petal.y / 50) * 2;
-          });
-          animationFrameId = requestAnimationFrame(gambarKelopak);
-        }
-        gambarKelopak();
-      }
-
-      setTimeout(()=>{
-        window.scrollTo(0, 0);
-        var overlay = document.querySelector(".loading-message");
-        overlay.style.display = "none";
-        var tomlv = document.querySelector(".blocklove");
-        tomlv.style.display = "flex";
+      /* ===================================================
+         OVERLAY / LOVE BUTTON
+      =================================================== */
+      setTimeout(function(){
+        window.scrollTo(0,0);
+        document.querySelector(".loading-message").style.display = "none";
+        document.querySelector(".blocklove").style.display = "flex";
       }, 50);
 
-      var sudahKlik = true;
-      document.getElementById('loveIn').innerHTML = '<style>.lovein svg{animation:none;stroke:#ff0000;stroke-width:1.3;fill:none;width:35px;height:35px}</style><label class="lovein"><svg class="line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g transform="translate(2.550170, 3.550158)"><path d="M0.371729633,8.89614246 C-0.701270367,5.54614246 0.553729633,1.38114246 4.07072963,0.249142462 C5.92072963,-0.347857538 8.20372963,0.150142462 9.50072963,1.93914246 C10.7237296,0.0841424625 13.0727296,-0.343857538 14.9207296,0.249142462 C18.4367296,1.38114246 19.6987296,5.54614246 18.6267296,8.89614246 C16.9567296,14.2061425 11.1297296,16.9721425 9.50072963,16.9721425 C7.87272963,16.9721425 2.09772963,14.2681425 0.371729633,8.89614246 Z"></path><path d="M13.23843,4.013842 C14.44543,4.137842 15.20043,5.094842 15.15543,6.435842"></path></g></svg></label><p id="ket">Sentuh LOVEnya!</p>';
-
-      document.getElementById("loveIn").onclick = async function() {
-        if (sudahKlik) {
-          audio.play();
-          document.querySelector(".overlay").style.display = "none";
-          setTimeout(()=>{
-            stiker1.classList.add("scale1");
-            teks1.classList.add("scale1");
-            setTimeout(function(){swiperBerfungsi=true;}, 500);
-            setTimeout(()=>{
-              var tombol1 = document.querySelector('#Tombol1');
-              if(tombol1) tombol1.classList.add("scale1");
-            }, 500);
-          }, 500);
-        } else {
-          sudahKlik = true;
-          document.getElementById('loveIn').innerHTML = '<style>.lovein svg{animation:none;stroke:#ff0000;stroke-width:1.3;fill:none;width:35px;height:35px}</style><label class="lovein"><svg class="line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g transform="translate(2.550170, 3.550158)"><path d="M0.371729633,8.89614246 C-0.701270367,5.54614246 0.553729633,1.38114246 4.07072963,0.249142462 C5.92072963,-0.347857538 8.20372963,0.150142462 9.50072963,1.93914246 C10.7237296,0.0841424625 13.0727296,-0.343857538 14.9207296,0.249142462 C18.4367296,1.38114246 19.6987296,5.54614246 18.6267296,8.89614246 C16.9567296,14.2061425 11.1297296,16.9721425 9.50072963,16.9721425 C7.87272963,16.9721425 2.09772963,14.2681425 0.371729633,8.89614246 Z"></path><path d="M13.23843,4.013842 C14.44543,4.137842 15.20043,5.094842 15.15543,6.435842"></path></g></svg></label><p id="ket">Sentuh LOVEnya!</p>';
-        }
-      }
-
-      function berjatuhan() {
-        const heart = document.createElement("div");
-        heart.innerHTML = "<svg class='line spin' style='opacity:.5;z-index:100' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><g transform='translate(2.550170, 3.550158)'><path d='M0.371729633,8.89614246 C-0.701270367,5.54614246 0.553729633,1.38114246 4.07072963,0.249142462 C5.92072963,-0.347857538 8.20372963,0.150142462 9.50072963,1.93914246 C10.7237296,0.0841424625 13.0727296,-0.343857538 14.9207296,0.249142462 C18.4367296,1.38114246 19.6987296,5.54614246 18.6267296,8.89614246 C16.9567296,14.2061425 11.1297296,16.9721425 9.50072963,16.9721425 C7.87272963,16.9721425 2.09772963,14.2681425 0.371729633,8.89614246 Z'></path><path d='M13.23843,4.013842 C14.44543,4.137842 15.20043,5.094842 15.15543,6.435842'></path></g></svg>";
-        heart.className = "heart-icon";
-        heart.style.left = (Math.random() * 95) + "vw";
-        heart.style.animationDuration = (Math.random() * 3) + 2 + "s";
-        document.body.appendChild(heart);
-      }
-
-      setInterval(function() {
-        var heartArr = document.querySelectorAll(".heart-icon");
-        if (heartArr.length > 100) {
-          heartArr[0].remove();
-        }
-      }, 100);
-
-      const scrollContainer = document.getElementById("scroll-container");
-
-      const swals = Swal.mixin({allowOutsideClick: false, cancelButtonColor: '#FF0040', imageWidth: 90, imageHeight: 90,});
-      const swalst = Swal.mixin({timer: 2400, allowOutsideClick: false, showConfirmButton: false, timerProgressBar: true, imageWidth: 90, imageHeight: 90,});
-      async function jawab(){await swals.fire('Kirim jawabannya<br>ke WhatsApp aku, ya! 😆');window.location = "https://api.whatsapp.com/send?phone=6285122936027&text=" + pesanwhatsapp;}
-
-      function tombol(){Tombol.style="margin-top:0;opacity:1;transform: scale(1);";ftom=1;} ftom = 0; jumlahKlik = 0;
-      function fungsibaru(btn) {
-        var tombol = document.getElementById("" + btn);
-        var tombolParent = tombol.parentNode;
-        var tombolPosisiX = Math.floor(Math.random() * 50) + 1;
-        var tombolPosisiY = Math.floor(Math.random() * 75) + 1;
-        var rotasiAcak = Math.floor(Math.random() * 360);
-        tombol.style.position = "relative";
-        tombol.style.left = tombolPosisiX + "px";
-        tombol.style.top = tombolPosisiY + "px";
-        tombol.style.transform = "rotate(" + rotasiAcak + "deg)";
-        tombolParent.appendChild(tombol);
-        jumlahKlik++;
-        if(jumlahKlik == 3){
-          fungsigamau();
-          jumlahKlik=0;
-        }
-      }
-
-      async function fungsigamau(){await swalst.fire({title: '' + kataditolak.innerHTML, timer: 2000, imageUrl: '' + stikerditolak.src,})}
-      function fungsimau(){jawab()}
-
-      function katanimasi2(){
-        stiker12.style = "transform:scale(0);opacity:0;transition:all .8s ease;margin-top:180px";
+      document.getElementById('loveIn').onclick = function() {
+        audio.play();
+        document.querySelector(".overlay").style.display = "none";
         setTimeout(function(){
-          stiker12a.src = stiker12b.src;
-          stiker12.style = "transition:all .8s ease;margin-top:180px";
-        },300);
-        new TypeIt("#teks10", {
-          strings: ["" + varteksditerima], startDelay: 50, speed: 40, cursor: true,
+          document.getElementById('stiker1').classList.add("scale1");
+          document.getElementById('teks1').classList.add("scale1");
+          document.getElementById('countdown-box').classList.add("scale1");
+          setTimeout(function(){
+            var t1 = document.querySelector('#Tombol1');
+            if(t1) t1.classList.add("scale1");
+          }, 500);
+        }, 500);
+      };
+
+      /* ===================================================
+         TYPEWRITER (FINAL SLIDE)
+      =================================================== */
+      var varteks = teks13.innerHTML;
+      teks13.innerHTML = "";
+
+      function katanimasi() {
+        new TypeIt("#teks13", {
+          strings: [varteks], startDelay: 250, speed: 22, cursor: true,
           afterComplete: function(){
-            teks10.innerHTML = varteksditerima;
-            setInterval(berjatuhan, 200);
-          },
+            teks13.innerHTML = varteks;
+            Tombol.style = "opacity:1;transform:scale(1);"; ftom = 1;
+            mulaiKelopak('game-canvas');
+          }
         }).go();
       }
 
-      swiperBerfungsi = false;
-      document.addEventListener('click', function() {});
+      /* ===================================================
+         PETAL ANIMATION
+      =================================================== */
+      var animationFrameId;
+      function mulaiKelopak(canvasId) {
+        var canvas = document.getElementById(canvasId);
+        if (!canvas) return;
+        var ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        var kelopak = Array.from({length: 20}, function(){
+          return { x: Math.random()*canvas.width, y: Math.random()*canvas.height, radius: Math.random()*5+2, speed: Math.random()*.5+1 };
+        });
+        function draw(){
+          ctx.clearRect(0,0,canvas.width,canvas.height);
+          kelopak.forEach(function(p){
+            ctx.beginPath(); ctx.arc(p.x,p.y,p.radius,0,Math.PI*2);
+            ctx.fillStyle='rgba(255,255,255,.2)'; ctx.fill();
+            p.y += p.speed;
+            if(p.y > canvas.height) p.y = -p.radius;
+            p.x += Math.sin(p.y/50)*2;
+          });
+          animationFrameId = requestAnimationFrame(draw);
+        }
+        draw();
+      }
 
-      // Countdown Timer sejak 15 September 2025
+      /* ===================================================
+         FALLING HEARTS
+      =================================================== */
+      function berjatuhan() {
+        var heart = document.createElement("div");
+        heart.innerHTML = "💗";
+        heart.className = "heart-icon";
+        heart.style.left = (Math.random()*95) + "vw";
+        heart.style.fontSize = "22px";
+        heart.style.animationDuration = (Math.random()*3+2) + "s";
+        document.body.appendChild(heart);
+      }
+      setInterval(function(){
+        var arr = document.querySelectorAll(".heart-icon");
+        if(arr.length > 100) arr[0].remove();
+      }, 100);
+
+      /* ===================================================
+         KIRIM / SWAL
+      =================================================== */
+      var swals = Swal.mixin({allowOutsideClick: false, cancelButtonColor:'#FF0040', imageWidth:90, imageHeight:90});
+      var swalst = Swal.mixin({timer:2400, allowOutsideClick:false, showConfirmButton:false, timerProgressBar:true, imageWidth:90, imageHeight:90});
+      async function jawab(){ await swals.fire('Kirim jawabannya<br>ke WhatsApp aku, ya! 😆'); window.location = "https://api.whatsapp.com/send?phone=6285122936027&text=" + pesanwhatsapp; }
+      function fungsimau(){ jawab(); }
+
+      /* ===================================================
+         COUNTDOWN TIMER
+      =================================================== */
       function updateCountdown() {
         var start = new Date('2025-09-15T00:00:00');
-        var now = new Date();
-        var diff = now - start;
-        if (diff < 0) diff = 0;
-        var totalSecs = Math.floor(diff / 1000);
-        var days  = Math.floor(totalSecs / 86400);
-        var hours = Math.floor((totalSecs % 86400) / 3600);
-        var mins  = Math.floor((totalSecs % 3600) / 60);
-        var secs  = totalSecs % 60;
-        document.getElementById('cnt-days').textContent  = String(days).padStart(3, '0');
-        document.getElementById('cnt-hours').textContent = String(hours).padStart(2, '0');
-        document.getElementById('cnt-mins').textContent  = String(mins).padStart(2, '0');
-        document.getElementById('cnt-secs').textContent  = String(secs).padStart(2, '0');
+        var diff = Math.max(0, new Date() - start);
+        var totalSecs = Math.floor(diff/1000);
+        var days  = Math.floor(totalSecs/86400);
+        var hours = Math.floor((totalSecs%86400)/3600);
+        var mins  = Math.floor((totalSecs%3600)/60);
+        var secs  = totalSecs%60;
+        document.getElementById('cnt-days').textContent  = String(days).padStart(3,'0');
+        document.getElementById('cnt-hours').textContent = String(hours).padStart(2,'0');
+        document.getElementById('cnt-mins').textContent  = String(mins).padStart(2,'0');
+        document.getElementById('cnt-secs').textContent  = String(secs).padStart(2,'0');
       }
       updateCountdown();
       setInterval(updateCountdown, 1000);
+
+      /* ===================================================
+         GAME 1 — KETUK HATI 💗
+      =================================================== */
+      var g1Running = false, g1Count = 0, g1TimeLeft = 8, g1Interval = null, g1Done = false;
+
+      function initGame1() {
+        g1Running = false; g1Count = 0; g1TimeLeft = 8; g1Done = false;
+        document.getElementById('g1-count').textContent = '0';
+        document.getElementById('g1-timer').textContent = 'ketukan';
+        document.getElementById('g1-result').textContent = '';
+        document.getElementById('g1-timer-display').textContent = 'Siap? Tekan hati untuk mulai! ⬇️';
+        document.getElementById('Tombol10').classList.remove('show');
+        clearInterval(g1Interval);
+      }
+
+      function tapHeart(e) {
+        if (g1Done) return;
+        if (!g1Running) {
+          g1Running = true;
+          document.getElementById('g1-timer-display').textContent = '⏳ Waktu tersisa: 8 detik!';
+          g1Interval = setInterval(function(){
+            g1TimeLeft--;
+            document.getElementById('g1-timer-display').textContent = '⏳ Waktu tersisa: ' + g1TimeLeft + ' detik!';
+            if(g1TimeLeft <= 0){
+              clearInterval(g1Interval);
+              g1Done = true;
+              g1Running = false;
+              finishGame1();
+            }
+          }, 1000);
+        }
+        g1Count++;
+        document.getElementById('g1-count').textContent = g1Count;
+        document.getElementById('g1-timer').textContent = 'ketukan! 💗';
+
+        // Mini floating heart
+        var mini = document.createElement('div');
+        mini.className = 'tap-mini';
+        mini.textContent = '💗';
+        mini.style.left = (e.clientX - 16) + 'px';
+        mini.style.top  = (e.clientY - 16) + 'px';
+        document.body.appendChild(mini);
+        setTimeout(function(){ mini.remove(); }, 1000);
+      }
+
+      function finishGame1() {
+        var msg;
+        if      (g1Count <  15) msg = "Aduh dikit amat " + g1Count + " kali... 😅 Masih sayang aku kan?";
+        else if (g1Count <= 35) msg = "Lumayan bucin! " + g1Count + " ketukan! 😄💗";
+        else if (g1Count <= 60) msg = "Wah super bucin! " + g1Count + " kali! Makasih sayang 😍💗💗";
+        else                    msg = "BUCIN LEVEL MAX!! " + g1Count + " kali!! Aku terharu 🤩💗💗💗";
+        document.getElementById('g1-result').textContent = msg;
+        document.getElementById('g1-timer-display').textContent = '🎉 Selesai!';
+        document.getElementById('Tombol10').classList.add('show');
+      }
+
+      /* ===================================================
+         GAME 2 — KUIS BUCIN 🧠
+      =================================================== */
+      var g2Questions = [
+        {
+          q: "Kita jadian tanggal berapa sayang? 🥺",
+          opts: ["17 Agustus 2025", "15 September 2025 ❤️", "1 Januari 2025", "Lupa hihi"],
+          correct: 1,
+          okMsg: "Yeay!! Kamu inget! Aku terharu 😭💗",
+          wrongMsg: "Lho?? Masa lupa?? 15 September dong sayang! 😤😂"
+        },
+        {
+          q: "Siapa yang lebih sering kangen duluan? 😆",
+          opts: ["Aku dong (Billa)", "Tomi pastinya", "Sama-sama bucin 💗", "Gatau ah"],
+          correct: 2,
+          okMsg: "Benerr! Kita sama-sama bucin! 😍💗",
+          wrongMsg: "Yakin?? Kita mah sama-sama bucin kali! 😂💗"
+        },
+        {
+          q: "Kalau aku lagi cemberut, apa yang kamu lakuin? 🥺",
+          opts: ["Diemin aja", "Rayu-rayu manja dong 😘", "Ikut cemberut", "Kabur dulu"],
+          correct: 1,
+          okMsg: "Makasih sayang udah mau rayu aku 😭💗💗",
+          wrongMsg: "Hmmm... harusnya rayu-rayu aku dong sayang! 😂🥺"
+        }
+      ];
+      var g2Current = 0, g2Answered = 0, g2Locked = false;
+
+      function initGame2() {
+        g2Current = 0; g2Answered = 0; g2Locked = false;
+        document.getElementById('Tombol11').classList.remove('show');
+        renderQuiz();
+      }
+
+      function renderQuiz() {
+        var q = g2Questions[g2Current];
+        document.getElementById('g2-progress').textContent = 'Pertanyaan ' + (g2Current+1) + ' dari ' + g2Questions.length;
+        document.getElementById('g2-question').textContent = q.q;
+        document.getElementById('g2-feedback').textContent = '';
+        var optsEl = document.getElementById('g2-opts');
+        optsEl.innerHTML = '';
+        g2Locked = false;
+        q.opts.forEach(function(opt, i){
+          var btn = document.createElement('button');
+          btn.className = 'quiz-btn';
+          btn.textContent = opt;
+          btn.onclick = function(){ answerQuiz(i, btn); };
+          optsEl.appendChild(btn);
+        });
+      }
+
+      function answerQuiz(idx, btn) {
+        if (g2Locked) return;
+        g2Locked = true;
+        var q = g2Questions[g2Current];
+        var allBtns = document.querySelectorAll('.quiz-btn');
+        allBtns[q.correct].classList.add('correct');
+        if (idx !== q.correct) btn.classList.add('wrong');
+        document.getElementById('g2-feedback').textContent = (idx === q.correct) ? q.okMsg : q.wrongMsg;
+
+        setTimeout(function(){
+          g2Current++;
+          if (g2Current < g2Questions.length) {
+            renderQuiz();
+          } else {
+            document.getElementById('g2-question').textContent = "🎉 Selesai! Kamu udah jawab semuanya ya sayang 😘💗";
+            document.getElementById('g2-opts').innerHTML = '';
+            document.getElementById('g2-feedback').textContent = "Makasih udah mau main kuis bucin sama aku! 🥰";
+            document.getElementById('Tombol11').classList.add('show');
+          }
+        }, 1500);
+      }
+
+      /* ===================================================
+         GAME 3 — TANGKAP BINTANG ⭐
+      =================================================== */
+      var g3Caught = 0, g3Total = 8;
+
+      function initGame3() {
+        g3Caught = 0;
+        document.getElementById('g3-count').textContent = '⭐ 0 / 8 tertangkap';
+        document.getElementById('g3-result').textContent = '';
+        document.getElementById('Tombol12').classList.remove('show');
+        var area = document.getElementById('star-area');
+        area.innerHTML = '';
+        var emojis = ['⭐','🌟','💫','✨','⭐','🌟','💫','✨'];
+        for (var i = 0; i < g3Total; i++) {
+          (function(idx){
+            var star = document.createElement('div');
+            star.className = 'star-item';
+            star.textContent = emojis[idx];
+            star.style.left = (8 + Math.random() * 75) + '%';
+            star.style.top  = (8 + Math.random() * 70) + '%';
+            star.style.animationDuration = (1.2 + Math.random() * 1.5) + 's';
+            star.style.animationDelay    = (Math.random() * 0.8) + 's';
+            star.onclick = function() { catchStar(star); };
+            area.appendChild(star);
+          })(i);
+        }
+      }
+
+      function catchStar(el) {
+        if (el.classList.contains('caught')) return;
+        el.classList.add('caught');
+        g3Caught++;
+        document.getElementById('g3-count').textContent = '⭐ ' + g3Caught + ' / ' + g3Total + ' tertangkap';
+        setTimeout(function(){ el.style.display = 'none'; }, 320);
+        if (g3Caught >= g3Total) {
+          document.getElementById('g3-result').textContent = "Yeayyy!! Kamu udah kumpulin semua bintang di hati aku!! 🌟💗 Makasih sayang!";
+          document.getElementById('Tombol12').classList.add('show');
+        }
+      }
+
+      /* ===================================================
+         MISC
+      =================================================== */
+      var ftom2 = 0, jumlahKlik = 0;
+      function fungsibaru(btn) {
+        var el = document.getElementById(btn);
+        el.style.position = "relative";
+        el.style.left = Math.floor(Math.random()*50+1) + "px";
+        el.style.top  = Math.floor(Math.random()*75+1) + "px";
+        el.style.transform = "rotate(" + Math.floor(Math.random()*360) + "deg)";
+        el.parentNode.appendChild(el);
+        jumlahKlik++;
+        if(jumlahKlik === 3){ swalst.fire({title:'Hehe', timer:2000}); jumlahKlik=0; }
+      }
+
+      var swiperBerfungsi = false;
     </script>
   </body>
 </html>
