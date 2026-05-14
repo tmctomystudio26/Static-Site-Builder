@@ -175,7 +175,7 @@
     </style>
   </head>
   <body>
-    <audio src="https://raw.githubusercontent.com/tmctomystudio26/Foto/main/CUTTTTAudioCutter_Ghea%20Indrawari%20-%201000X%20(Official%20Visualizer).mp3" id="linkmp3" class="sembunyi" loop></audio>
+    <audio src="https://raw.githubusercontent.com/tmctomystudio26/github.musik.io/main/Cutt%20-%20Bukti%20%E2%80%93%20Virgoun%20Cover%20by%20PI7U_2.mp3" id="linkmp3" class="sembunyi" loop></audio>
 
     <div class="overlay">
       <div class="loading-message">Haloo ictliku cayangg<br />Tunggu dulu ya Billa sayang.. 💗🥰😘😘</div>
@@ -193,7 +193,7 @@
     </div>
 
     <div id="bodyblur">
-      <img src="https://raw.githubusercontent.com/tmctomystudio26/Foto/refs/heads/main/1001256411-picsay.jpg" id="wallpaper" />
+      <img src="https://raw.githubusercontent.com/tmctomystudio26/github.musik.io/main/1765657865941.jpg" id="wallpaper" />
     </div>
     <div style="position:fixed;bottom:10px;right:10px;opacity:.6;font-size:10px;color:white;z-index:1000;pointer-events:none;text-shadow:1px 1px 2px black;">Tomi 💗❤️ Billa Sayang</div>
 
@@ -386,7 +386,7 @@
             <div class="game-result" id="g3-result"></div>
           </div>
           <div class="lanjut-btn" id="Tombol12">
-            <a onclick="showAnnivPopup()">Lanjut ke Pesan 💌</a>
+            <a onclick="swiper.slideNext()">Lanjut ke Pesan 💌</a>
           </div>
         </div>
 
@@ -805,136 +805,6 @@
       /* ===================================================
          MISC
       =================================================== */
-      /* ===================================================
-         ANNIVERSARY POPUP (setelah game selesai semua)
-      =================================================== */
-      /* --- Confetti canvas --- */
-      var confettiCanvas = null, confettiCtx = null, confettiPieces = [], confettiRaf = null;
-      var CONFETTI_EMOJIS = ['💗','🌸','✨','💕','🌹','💖','🎉','⭐','🎊','💝'];
-
-      function startConfetti() {
-        if (!confettiCanvas) {
-          confettiCanvas = document.createElement('canvas');
-          confettiCanvas.id = 'confetti-cv';
-          confettiCanvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:99998;';
-          document.body.appendChild(confettiCanvas);
-          confettiCtx = confettiCanvas.getContext('2d');
-        }
-        confettiCanvas.width  = window.innerWidth;
-        confettiCanvas.height = window.innerHeight;
-        confettiPieces = [];
-        /* Burst: spawn 80 pieces from random x near center */
-        for (var i = 0; i < 80; i++) {
-          var angle = (Math.random() * Math.PI * 2);
-          var speed = Math.random() * 6 + 2;
-          confettiPieces.push({
-            x:     confettiCanvas.width  * (0.3 + Math.random() * 0.4),
-            y:     confettiCanvas.height * (0.2 + Math.random() * 0.3),
-            vx:    Math.cos(angle) * speed,
-            vy:    Math.sin(angle) * speed - 4,
-            gravity: 0.18,
-            emoji: CONFETTI_EMOJIS[Math.floor(Math.random() * CONFETTI_EMOJIS.length)],
-            size:  16 + Math.random() * 14,
-            alpha: 1,
-            rot:   Math.random() * 360,
-            rotV:  (Math.random() - .5) * 6
-          });
-        }
-        cancelAnimationFrame(confettiRaf);
-        drawConfetti();
-      }
-
-      function drawConfetti() {
-        confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
-        var alive = false;
-        confettiPieces.forEach(function(p) {
-          p.vy    += p.gravity;
-          p.x     += p.vx;
-          p.y     += p.vy;
-          p.rot   += p.rotV;
-          p.alpha -= 0.008;
-          if (p.alpha <= 0) return;
-          alive = true;
-          confettiCtx.save();
-          confettiCtx.globalAlpha = Math.max(0, p.alpha);
-          confettiCtx.translate(p.x, p.y);
-          confettiCtx.rotate(p.rot * Math.PI / 180);
-          confettiCtx.font = p.size + 'px serif';
-          confettiCtx.textAlign = 'center';
-          confettiCtx.textBaseline = 'middle';
-          confettiCtx.fillText(p.emoji, 0, 0);
-          confettiCtx.restore();
-        });
-        if (alive) {
-          confettiRaf = requestAnimationFrame(drawConfetti);
-        } else {
-          stopConfetti();
-        }
-      }
-
-      function stopConfetti() {
-        cancelAnimationFrame(confettiRaf);
-        if (confettiCanvas) {
-          confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
-        }
-      }
-
-      function showAnnivPopup() {
-        /* inject styles once */
-        if (!document.getElementById('anniv-kf')) {
-          var s = document.createElement('style');
-          s.id = 'anniv-kf';
-          s.textContent = `
-            @keyframes popHeart{from{transform:scale(1);}to{transform:scale(1.25);}}
-            @keyframes slideUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
-            .anniv-popup{
-              border:2px solid rgba(255,150,180,.8)!important;
-              border-radius:28px!important;
-              box-shadow:0 0 60px rgba(255,80,140,.5), 0 0 20px rgba(255,180,210,.3)!important;
-              animation:slideUp .45s ease!important;
-            }
-            .anniv-bar{background:linear-gradient(to right,#ff6b9d,#ffb6c1)!important;height:5px!important;border-radius:3px!important;}
-            .anniv-inner > * { animation:slideUp .5s ease both; }
-          `;
-          document.head.appendChild(s);
-        }
-
-        startConfetti();
-
-        Swal.fire({
-          html: `
-            <div class="anniv-inner" style="font-family:'Itim',cursive;text-align:center;padding:8px 0;">
-              <div style="font-size:52px;margin-bottom:8px;display:inline-block;animation:popHeart .65s ease infinite alternate;">💗</div>
-              <div style="font-size:12px;color:rgba(255,200,220,.9);letter-spacing:3px;margin-bottom:8px;">✨ ─── ✨ ─── ✨</div>
-              <div style="font-size:13px;color:rgba(255,220,230,.8);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px;">Selamat</div>
-              <div style="font-size:24px;font-weight:700;color:#fff;line-height:1.35;margin-bottom:6px;text-shadow:0 0 20px rgba(255,100,150,.8);">
-                Happy 8 Month<br/>Anniversary
-              </div>
-              <div style="font-size:28px;font-weight:700;color:#FFB6C1;margin-bottom:12px;text-shadow:0 0 16px rgba(255,150,180,.7);">
-                Zalzabila Sayang 💕
-              </div>
-              <div style="width:60px;height:2px;background:linear-gradient(to right,transparent,rgba(255,180,210,.8),transparent);margin:0 auto 12px auto;"></div>
-              <div style="font-size:13px;color:rgba(255,220,235,.88);line-height:1.7;">
-                Terima kasih sudah mengisi<br/>8 bulan hidupku dengan cinta 🥰<br/>
-                <span style="font-size:12px;color:rgba(255,200,220,.7);">Tomi ❤️ Billa — selamanya</span>
-              </div>
-              <div style="font-size:12px;color:rgba(255,200,220,.9);letter-spacing:3px;margin-top:12px;">✨ ─── ✨ ─── ✨</div>
-            </div>`,
-          background: 'linear-gradient(145deg, rgba(90,0,35,.96), rgba(50,0,20,.98))',
-          backdrop:   'rgba(0,0,0,.65)',
-          showConfirmButton: false,
-          timer: 4500,
-          timerProgressBar: true,
-          width: '310px',
-          padding: '30px 22px 22px 22px',
-          customClass: { popup: 'anniv-popup', timerProgressBar: 'anniv-bar' },
-          willClose: function() {
-            stopConfetti();
-            swiper.slideNext();
-          }
-        });
-      }
-
       var ftom2 = 0, jumlahKlik = 0;
       function fungsibaru(btn) {
         var el = document.getElementById(btn);
