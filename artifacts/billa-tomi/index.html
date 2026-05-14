@@ -386,7 +386,7 @@
             <div class="game-result" id="g3-result"></div>
           </div>
           <div class="lanjut-btn" id="Tombol12">
-            <a onclick="swiper.slideNext()">Lanjut ke Pesan 💌</a>
+            <a onclick="showAnnivPopup()">Lanjut ke Pesan 💌</a>
           </div>
         </div>
 
@@ -805,6 +805,53 @@
       /* ===================================================
          MISC
       =================================================== */
+      /* ===================================================
+         ANNIVERSARY POPUP (setelah game selesai semua)
+      =================================================== */
+      function showAnnivPopup() {
+        Swal.fire({
+          html: `
+            <div style="font-family:'Itim',cursive;text-align:center;padding:10px 0;">
+              <div style="font-size:48px;margin-bottom:10px;animation:popHeart .7s ease infinite alternate;">💗</div>
+              <div style="font-size:13px;color:rgba(255,200,220,.9);letter-spacing:2px;margin-bottom:6px;">✨ — ✨ — ✨</div>
+              <div style="font-size:22px;font-weight:700;color:#fff;line-height:1.4;margin-bottom:8px;">
+                Happy 8 Month<br/>Anniversary
+              </div>
+              <div style="font-size:26px;font-weight:700;color:#FFB6C1;margin-bottom:10px;">
+                Zalzabila Sayang 💕
+              </div>
+              <div style="font-size:13px;color:rgba(255,220,230,.85);line-height:1.6;">
+                Terima kasih sudah mengisi<br/>8 bulan hidupku dengan cinta 🥰
+              </div>
+              <div style="font-size:13px;color:rgba(255,200,220,.9);letter-spacing:2px;margin-top:10px;">✨ — ✨ — ✨</div>
+            </div>`,
+          background: 'rgba(80,0,30,.92)',
+          backdrop: 'rgba(0,0,0,.7)',
+          showConfirmButton: false,
+          timer: 4000,
+          timerProgressBar: true,
+          width: '320px',
+          padding: '28px 20px',
+          customClass: { popup: 'anniv-popup', timerProgressBar: 'anniv-bar' },
+          didOpen: function() {
+            // Inject keyframes for the popup heart animation once
+            if (!document.getElementById('anniv-kf')) {
+              var s = document.createElement('style');
+              s.id = 'anniv-kf';
+              s.textContent = `
+                @keyframes popHeart{from{transform:scale(1);}to{transform:scale(1.25);}}
+                .anniv-popup{border:2px solid rgba(255,150,180,.7)!important;border-radius:24px!important;box-shadow:0 0 40px rgba(255,100,150,.4)!important;}
+                .anniv-bar{background:linear-gradient(to right,#ff6b9d,#ffb6c1)!important;height:4px!important;}
+              `;
+              document.head.appendChild(s);
+            }
+          },
+          willClose: function() {
+            swiper.slideNext();
+          }
+        });
+      }
+
       var ftom2 = 0, jumlahKlik = 0;
       function fungsibaru(btn) {
         var el = document.getElementById(btn);
