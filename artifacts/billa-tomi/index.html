@@ -175,7 +175,7 @@
     </style>
   </head>
   <body>
-    <audio src="https://raw.githubusercontent.com/tmctomystudio26/github.musik.io/main/Cutt%20-%20Bukti%20%E2%80%93%20Virgoun%20Cover%20by%20PI7U_2.mp3" id="linkmp3" class="sembunyi" loop></audio>
+    <audio src="https://raw.githubusercontent.com/tmctomystudio26/Foto/main/CUTTTTAudioCutter_Ghea%20Indrawari%20-%201000X%20(Official%20Visualizer).mp3" id="linkmp3" class="sembunyi" loop></audio>
 
     <div class="overlay">
       <div class="loading-message">Haloo ictliku cayangg<br />Tunggu dulu ya Billa sayang.. 💗🥰😘😘</div>
@@ -193,7 +193,7 @@
     </div>
 
     <div id="bodyblur">
-      <img src="https://raw.githubusercontent.com/tmctomystudio26/github.musik.io/main/1765657865941.jpg" id="wallpaper" />
+      <img src="https://raw.githubusercontent.com/tmctomystudio26/Foto/refs/heads/main/1001256411-picsay.jpg" id="wallpaper" />
     </div>
     <div style="position:fixed;bottom:10px;right:10px;opacity:.6;font-size:10px;color:white;z-index:1000;pointer-events:none;text-shadow:1px 1px 2px black;">Tomi 💗❤️ Billa Sayang</div>
 
@@ -483,7 +483,7 @@
               if (teksSekarang === 11) initGame2();
               if (teksSekarang === 12) initGame3();
 
-              // Final slide: build WhatsApp message + start typewriter
+              // Final slide: popup dulu, lalu typewriter
               if (teksSekarang === 13) {
                 pesanwhatsapp = "Aloo%20Cuamiiku%20Sayang%2C%20Ini%20Dari%20Aku%20Ya%20%F0%9F%A5%B0%F0%9F%A4%AD%F0%9F%98%98%0A%0ABaik%3A%20"
                   + rangeValue2.textContent + "%0ARandom%3A%20" + rangeValue3.textContent
@@ -493,7 +493,7 @@
                   + "%0AAku%20Sayang%20Kamu%3A%20" + rangeValue7.textContent
                   + "%0AWalau%20bandel%2C%20aku%20tetep%20sayang%20kamu%3A%20" + encodeURIComponent(iteks8.value)
                   + "%0APesan%20buat%20Kamu%3A%20"  + encodeURIComponent(iteks9.value);
-                katanimasi();
+                tampilPopupAnniversary();
               }
             }, 50);
           }
@@ -546,8 +546,29 @@
       };
 
       /* ===================================================
-         TYPEWRITER (FINAL SLIDE)
+         POPUP ANNIVERSARY → lalu TYPEWRITER
       =================================================== */
+      function tampilPopupAnniversary() {
+        Swal.fire({
+          html: '<div style="font-family:\'Itim\',cursive;padding:10px 0;">' +
+                '<div style="font-size:36px;margin-bottom:10px;">🎉💗🎉</div>' +
+                '<div style="font-size:22px;font-weight:700;color:#FFD6E7;line-height:1.4em;text-shadow:0 2px 8px rgba(255,50,100,.6);">Happy 8 Month Anniversary</div>' +
+                '<div style="font-size:17px;color:rgba(255,220,230,1);margin-top:8px;letter-spacing:.5px;">Zalzabila &amp; Tomy</div>' +
+                '<div style="font-size:28px;margin-top:12px;animation:heartBounce .8s ease infinite alternate;">💗</div>' +
+                '</div>',
+          background: 'rgba(0,0,0,.85)',
+          backdrop: 'rgba(80,0,30,0.6)',
+          showConfirmButton: false,
+          timer: 3200,
+          timerProgressBar: true,
+          allowOutsideClick: false,
+          width: 300,
+          customClass: { popup: 'anniversary-popup' },
+        }).then(function() {
+          katanimasi();
+        });
+      }
+
       var varteks = teks13.innerHTML;
       teks13.innerHTML = "";
 
